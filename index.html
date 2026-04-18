@@ -7,12 +7,41 @@
   <link rel="stylesheet" href="style.css">
 </head>
 <body>
-  <div id="game-container">
-    <h1>Kennedy's Unicorn Game 🦄</h1>
-    <div id="game-area">
-      <p>Game coming soon! 🌈</p>
+
+  <div id="hud">
+    <span id="hud-level">Level 1</span>
+    <span id="hud-progress">⭐ 0 / 10</span>
+    <div id="hud-bar-wrap"><div id="hud-bar"></div></div>
+    <span id="hud-coins">🪙 0</span>
+    <button id="shop-btn">🛒 Shop</button>
+  </div>
+
+  <div id="game-area" class="bg-1"></div>
+
+  <!-- Start screen -->
+  <div id="start-overlay">
+    <div class="overlay-box">
+      <div class="overlay-title">Kennedy's Unicorn Game 🦄</div>
+      <p>Click the unicorns to collect them!<br>Earn coins and unlock new styles!</p>
+      <button id="start-btn" class="big-btn">Click to Start ✨</button>
     </div>
   </div>
+
+  <!-- Level-up celebration -->
+  <div id="levelup-overlay" class="hidden">
+    <div id="levelup-text">✨ LEVEL UP! ✨</div>
+  </div>
+
+  <!-- Shop -->
+  <div id="shop-overlay" class="hidden">
+    <div id="shop-panel">
+      <button id="shop-close">✕</button>
+      <h2>🛒 Unicorn Shop</h2>
+      <p id="shop-coins-display">🪙 0 coins</p>
+      <div id="shop-grid"></div>
+    </div>
+  </div>
+
   <script src="game.js"></script>
 </body>
 </html>
